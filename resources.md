@@ -1,4 +1,4 @@
 #My_personal_Resources
-[Youtube_Channel: Bro Code](https://www.youtube.com/watch?v=ix9cRaBkVe0&t=929s "An English chennel")
+[Youtube_Channel: Bro Code](https://www.youtube.com/watch?v=ix9cRaBkVe0&t=929s)
 
-[GitHub](https://github.com "A platform for hosting and managing Git repositories")
+[Full Playlist course: Elzero Web School] (https://www.youtube.com/playlist?list=PLDoPjvoNmBAyE_gei5d18qkfIe-Z8mocs)
